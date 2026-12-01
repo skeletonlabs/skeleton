@@ -12,6 +12,7 @@
 		"verbatimModuleSyntax": true,
 		"strict": true,
 		"noUncheckedIndexedAccess": true,
+		"exactOptionalPropertyTypes": true,
 		"noImplicitOverride": true,
 		"declaration": true,
 		"noEmit": true,
