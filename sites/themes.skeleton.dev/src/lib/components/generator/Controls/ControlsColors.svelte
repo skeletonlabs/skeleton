@@ -13,6 +13,7 @@
 	import PencilIcon from "@lucide/svelte/icons/pencil";
 	import SproutIcon from "@lucide/svelte/icons/sprout";
 	import { Tabs } from "@skeletonlabs/skeleton-svelte";
+	import chroma from "chroma-js";
 
 	interface ColorSelection {
 		label: string;
@@ -183,12 +184,16 @@
 						<table class="table">
 							<tbody>
 								{#each rxShadeArray as shade}
+									{@const isValid = chroma.valid(
+										settingsColors[getColorKey(color.value, shade.toString())],
+									)}
 									<tr>
 										<td class="text-xs opacity-60">{shade}</td>
 										<td>
 											<input
 												type="text"
 												class="input"
+												aria-invalid={!isValid}
 												bind:value={
 													settingsColors[
 														getColorKey(color.value, shade.toString())
@@ -197,6 +202,11 @@
 												onblur={() =>
 													genColorRamp(showAllShades, color.value)}
 											/>
+											{#if !isValid}
+												<p class="text-error-500 mt-1 text-xs">
+													Invalid color value.
+												</p>
+											{/if}
 										</td>
 										<td class="w-[1%] whitespace-nowrap">
 											<!-- Known issue in Chrome; can ignore the console warning -->
