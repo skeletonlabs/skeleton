@@ -1,5 +1,14 @@
 # @skeletonlabs/skeleton-svelte
 
+## 5.0.7
+
+### Patch Changes
+
+- deps: bump `@zagjs/*` to `1.49.0`
+
+- Updated dependencies:
+    - @skeletonlabs/skeleton-common@5.0.7
+
 ## 5.0.6
 
 ### Patch Changes

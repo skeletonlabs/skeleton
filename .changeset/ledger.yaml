@@ -14,6 +14,10 @@
     dir: packages/skeleton-react
     intents:
         - kind-eggs-yawn
+"@skeletonlabs/skeleton-react@5.0.7":
+    dir: packages/skeleton-react
+    intents:
+        - smart-chairs-rhyme
 "@skeletonlabs/skeleton-svelte@5.0.5":
     dir: packages/skeleton-svelte
     intents:
@@ -22,6 +26,10 @@
     dir: packages/skeleton-svelte
     intents:
         - kind-eggs-yawn
+"@skeletonlabs/skeleton-svelte@5.0.7":
+    dir: packages/skeleton-svelte
+    intents:
+        - smart-chairs-rhyme
 "@skeletonlabs/skeleton@5.0.6":
     dir: packages/skeleton
     intents:

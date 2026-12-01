@@ -1,5 +1,7 @@
 # @skeletonlabs/skeleton-common
 
+## 5.0.7
+
 ## 5.0.6
 
 ### Patch Changes
