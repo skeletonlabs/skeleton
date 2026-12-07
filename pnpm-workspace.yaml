@@ -53,7 +53,7 @@ catalog:
     "@astrojs/react": 7.1.9
     "@astrojs/sitemap": 3.7.6
     "@astrojs/svelte": 9.1.6
-    "@astrojs/vercel": 11.0.22
+    "@astrojs/vercel": 12.0.0
     "@clack/prompts": 1.9.0
     "@comark/svelte": ^0.9.2
     "@faker-js/faker": 10.6.0
