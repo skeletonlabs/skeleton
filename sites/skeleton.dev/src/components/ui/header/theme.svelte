@@ -30,7 +30,11 @@
 </script>
 
 <Popover>
-	<Popover.Trigger class="btn hover:preset-tonal data-[state=open]:preset-tonal px-2">
+	<Popover.Trigger
+		class="btn hover:preset-tonal data-[state=open]:preset-tonal px-2"
+		title="Theme"
+		aria-label="Theme"
+	>
 		<PaletteIcon class="size-4" />
 		<span class="hidden xl:inline">Theme</span>
 		<ChevronDownIcon class="size-4 opacity-50" />
