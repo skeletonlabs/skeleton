@@ -13,16 +13,11 @@ import { CheckIcon, CircleDollarSignIcon, SearchIcon } from "lucide-react";
 
 	<!-- Amount -->
 	<div class="field-group grid-cols-[auto_1fr_auto]">
-		<label
-			class="label label-text preset-tonal-primary"
-			for="amount"
-			title="Money"
-			aria-label="Money"
-		>
+		<label class="label label-text preset-tonal-primary" for="amount" title="Money">
 			<CircleDollarSignIcon size={16} />
 		</label>
 		<input class="input" type="text" name="amount" id="amount" placeholder="Amount" />
-		<select class="select" name="currency" id="currency">
+		<select class="select" name="currency" id="currency" aria-label="Currency">
 			<option>USD</option>
 			<option>CAD</option>
 			<option>EUR</option>
