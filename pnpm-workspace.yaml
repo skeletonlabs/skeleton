@@ -51,37 +51,37 @@ catalog:
     "@astrojs/mdx": 8.1.6
     "@astrojs/partytown": 2.1.9
     "@astrojs/react": 7.1.9
-    "@astrojs/sitemap": 3.7.6
+    "@astrojs/sitemap": 3.7.7
     "@astrojs/svelte": 9.1.6
     "@astrojs/vercel": 12.0.0
     "@clack/prompts": 1.9.0
-    "@comark/svelte": ^0.9.2
+    "@comark/svelte": ^0.10.0
     "@faker-js/faker": 10.6.0
     "@floating-ui/dom": 1.8.0
-    "@iconify-json/simple-icons": 1.2.104
+    "@iconify-json/simple-icons": 1.2.106
     "@internationalized/date": 3.12.4
-    "@lucide/astro": 1.82.0
-    "@lucide/svelte": 1.82.0
+    "@lucide/astro": 1.89.0
+    "@lucide/svelte": 1.89.0
     "@neondatabase/serverless": 1.2.2
-    "@playwright/test": 1.65.1
+    "@playwright/test": 1.65.2
     "@resvg/resvg-js": 2.6.2
-    "@shikijs/core": 4.6.0
-    "@shikijs/engine-javascript": 4.6.0
-    "@shikijs/langs": 4.6.0
-    "@shikijs/themes": 4.6.0
-    "@shikijs/transformers": 4.6.0
-    "@shikijs/types": 4.6.0
+    "@shikijs/core": 4.6.1
+    "@shikijs/engine-javascript": 4.6.1
+    "@shikijs/langs": 4.6.1
+    "@shikijs/themes": 4.6.1
+    "@shikijs/transformers": 4.6.1
+    "@shikijs/types": 4.6.1
     "@stackblitz/sdk": 1.11.1
     "@sveltejs/adapter-auto": ^9.0.0
     "@sveltejs/adapter-vercel": ^7.0.3
     "@sveltejs/kit": ^3.2.0
     "@sveltejs/package": 3.0.3
-    "@sveltejs/vite-plugin-svelte": 7.3.2
+    "@sveltejs/vite-plugin-svelte": 7.3.3
     "@tailwindcss/forms": 0.5.11
     "@tailwindcss/vite": 4.3.5
-    "@tanstack/react-router": 1.170.46
-    "@tanstack/react-start": 1.169.7
-    "@tanstack/router-cli": 1.168.0
+    "@tanstack/react-router": 1.171.0
+    "@tanstack/react-start": 1.170.1
+    "@tanstack/router-cli": 1.168.2
     "@types/chroma-js": 3.1.3
     "@types/estree": 1.0.11
     "@types/html-escaper": 3.0.4
@@ -90,47 +90,47 @@ catalog:
     "@types/react": 19.3.3
     "@types/react-dom": 19.3.0
     "@types/semver": 7.8.0
-    "@vitejs/plugin-react": 6.3.0
+    "@vitejs/plugin-react": 6.3.1
     "@vitest/browser-playwright": 5.1.2
-    "@zag-js/accordion": 1.49.0
-    "@zag-js/avatar": 1.49.0
-    "@zag-js/carousel": 1.49.0
-    "@zag-js/collapsible": 1.49.0
-    "@zag-js/collection": 1.49.0
-    "@zag-js/combobox": 1.49.0
-    "@zag-js/date-picker": 1.49.0
-    "@zag-js/dialog": 1.49.0
-    "@zag-js/file-upload": 1.49.0
-    "@zag-js/floating-panel": 1.49.0
-    "@zag-js/i18n-utils": 1.49.0
-    "@zag-js/listbox": 1.49.0
-    "@zag-js/marquee": 1.49.0
-    "@zag-js/menu": 1.49.0
-    "@zag-js/pagination": 1.49.0
-    "@zag-js/popover": 1.49.0
-    "@zag-js/progress": 1.49.0
-    "@zag-js/qr-code": 1.49.0
-    "@zag-js/radio-group": 1.49.0
-    "@zag-js/rating-group": 1.49.0
-    "@zag-js/react": 1.49.0
-    "@zag-js/slider": 1.49.0
-    "@zag-js/steps": 1.49.0
-    "@zag-js/svelte": 1.49.0
-    "@zag-js/switch": 1.49.0
-    "@zag-js/tabs": 1.49.0
-    "@zag-js/tags-input": 1.49.0
-    "@zag-js/toast": 1.49.0
-    "@zag-js/toggle-group": 1.49.0
-    "@zag-js/tooltip": 1.49.0
-    "@zag-js/tree-view": 1.49.0
-    astro: 7.4.13
+    "@zag-js/accordion": 1.49.1
+    "@zag-js/avatar": 1.49.1
+    "@zag-js/carousel": 1.49.1
+    "@zag-js/collapsible": 1.49.1
+    "@zag-js/collection": 1.49.1
+    "@zag-js/combobox": 1.49.1
+    "@zag-js/date-picker": 1.49.1
+    "@zag-js/dialog": 1.49.1
+    "@zag-js/file-upload": 1.49.1
+    "@zag-js/floating-panel": 1.49.1
+    "@zag-js/i18n-utils": 1.49.1
+    "@zag-js/listbox": 1.49.1
+    "@zag-js/marquee": 1.49.1
+    "@zag-js/menu": 1.49.1
+    "@zag-js/pagination": 1.49.1
+    "@zag-js/popover": 1.49.1
+    "@zag-js/progress": 1.49.1
+    "@zag-js/qr-code": 1.49.1
+    "@zag-js/radio-group": 1.49.1
+    "@zag-js/rating-group": 1.49.1
+    "@zag-js/react": 1.49.1
+    "@zag-js/slider": 1.49.1
+    "@zag-js/steps": 1.49.1
+    "@zag-js/svelte": 1.49.1
+    "@zag-js/switch": 1.49.1
+    "@zag-js/tabs": 1.49.1
+    "@zag-js/tags-input": 1.49.1
+    "@zag-js/toast": 1.49.1
+    "@zag-js/toggle-group": 1.49.1
+    "@zag-js/tooltip": 1.49.1
+    "@zag-js/tree-view": 1.49.1
+    astro: 7.4.14
     astro-pagefind: 2.0.1
     astro-seo: 1.2.0
-    better-auth: 1.7.28
+    better-auth: 1.7.30
     chroma-js: 3.3.0
     clean-package: 2.2.0
     colorette: 2.0.20
-    comark: ^0.9.2
+    comark: ^0.10.0
     commander: 15.1.0
     detect-indent: 7.0.2
     drizzle-kit: 1.0.0-rc.5-ab785fc
@@ -139,43 +139,43 @@ catalog:
     html-escaper: 3.0.3
     latest-version: 9.0.0
     lightningcss: 1.33.0
-    lucide-react: 1.82.0
+    lucide-react: 1.89.0
     magic-string: 1.4.5
     mdast-util-from-markdown: 2.1.0
     mdast-util-gfm: 3.1.0
     mdast-util-mdx: 3.0.0
-    mdast-util-to-markdown: 2.2.5
+    mdast-util-to-markdown: 2.2.6
     micromark-extension-mdxjs: 3.0.0
     nanoid: 6.0.2
     neverthrow: 8.2.0
-    node-html-parser: 9.0.7
-    octokit: 5.0.5
-    oxc-resolver: 11.24.2
-    oxfmt: 0.80.0
-    oxlint: 1.95.0
+    node-html-parser: 9.0.17
+    octokit: 5.0.7
+    oxc-resolver: 11.25.0
+    oxfmt: 0.82.0
+    oxlint: 1.97.0
     oxlint-tsgolint: 7.0.2009
-    package-manager-detector: 1.9.0
-    playwright: 1.65.1
+    package-manager-detector: 1.10.0
+    playwright: 1.65.2
     postcss: 8.5.34
-    postgres: 4.1.1
+    postgres: 4.3.0
     react: 19.3.1
     react-dom: 19.3.1
-    satori: 0.63.2
+    satori: 0.64.3
     semver: 7.8.6
-    sharp: 0.35.5
-    shiki: 4.6.0
-    svelte: 5.59.2
-    svelte-check: 4.7.8
+    sharp: 0.35.6
+    shiki: 4.6.1
+    svelte: 5.60.2
+    svelte-check: 4.7.9
     tailwindcss: 4.3.5
     tinyglobby: 0.2.17
     ts-morph: 28.0.0
-    tsdown: 0.23.7
+    tsdown: 0.23.9
     type-fest: 6.0.3
     typescript: 6.0.3
     unist-util-visit: 5.2.0
     unplugin-icons: 24.0.0
-    valibot: 1.5.0
-    vite: 8.4.0
+    valibot: 1.6.0
+    vite: 8.4.2
     vitest: 5.1.2
     vitest-browser-react: 2.3.0
     vitest-browser-svelte: 3.1.0
