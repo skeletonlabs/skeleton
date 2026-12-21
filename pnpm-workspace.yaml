@@ -132,7 +132,7 @@ catalog:
     colorette: 2.0.20
     comark: ^0.9.2
     commander: 15.1.0
-    detect-indent: 7.0.2
+    detect-indent: 8.0.0
     drizzle-kit: 1.0.0-rc.5-ab785fc
     drizzle-orm: 1.0.0-rc.5-ab785fc
     fuse.js: 7.5.0
