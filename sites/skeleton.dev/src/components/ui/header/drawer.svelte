@@ -11,7 +11,7 @@
 </script>
 
 <Dialog>
-	<Dialog.Trigger class="btn-icon hover:preset-tonal">
+	<Dialog.Trigger class="btn-icon hover:preset-tonal" title="Menu" aria-label="Menu">
 		<MenuIcon class="size-4" />
 	</Dialog.Trigger>
 	<Portal>
