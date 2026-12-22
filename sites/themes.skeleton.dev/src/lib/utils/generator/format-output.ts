@@ -85,7 +85,8 @@ export function formatBrand(brand: SettingsBrand) {
 export function formatColors(colors: SettingsColors) {
 	const _colors = JSON.parse(JSON.stringify(colors));
 	Object.keys(_colors).forEach((key) => {
-		if (_colors[key].includes("#")) {
+		// Skip values that are not a valid color yet (e.g. a half-typed `#d3e5f`), chroma would throw
+		if (_colors[key].includes("#") && chroma.valid(_colors[key])) {
 			_colors[key] = chroma(_colors[key]).css("oklch");
 		}
 	});
